@@ -1,0 +1,81 @@
+https
+GET
+api.github.com
+None
+/repos/EnricoMi/PyGithub/releases/assets/224868540
+{'Accept': 'application/octet-stream', 'Authorization': 'token private_token_removed', 'User-Agent': 'PyGithub/Python'}
+None
+302
+[('Date', 'Thu, 30 Jan 2025 12:21:26 GMT'), ('Content-Type', 'text/html;charset=utf-8'), ('Content-Length', '0'), ('Location', 'https://objects.githubusercontent.com/github-production-release-asset-2e65be/446365735/eae43c8b-293d-4fb1-b84c-734756819b27?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20250130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250130T122126Z&X-Amz-Expires=300&X-Amz-Signature=d873e75eb478a9e5e9c21975f40f7616c6f07803deae1a05c72cb00be37fb081&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Dasset1.md&response-content-type=application%2Foctet-stream'), ('x-github-api-version-selected', '2022-11-28'), ('X-RateLimit-Limit', '5000'), ('X-RateLimit-Remaining', '4995'), ('X-RateLimit-Reset', '1738243279'), ('X-RateLimit-Used', '5'), ('X-RateLimit-Resource', 'core'), ('Access-Control-Expose-Headers', 'ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset'), ('Access-Control-Allow-Origin', '*'), ('Strict-Transport-Security', 'max-age=31536000; includeSubdomains; preload'), ('X-Frame-Options', 'deny'), ('X-Content-Type-Options', 'nosniff'), ('X-XSS-Protection', '0'), ('Referrer-Policy', 'origin-when-cross-origin, strict-origin-when-cross-origin'), ('Content-Security-Policy', "default-src 'none'"), ('Vary', 'Accept-Encoding, Accept, X-Requested-With'), ('Server', 'github.com'), ('X-GitHub-Request-Id', 'D896:30E08B:16F37B7:17A638D:679B6EC6')]
+
+
+https
+GET
+objects.githubusercontent.com
+None
+/github-production-release-asset-2e65be/446365735/eae43c8b-293d-4fb1-b84c-734756819b27?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20250130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250130T122126Z&X-Amz-Expires=300&X-Amz-Signature=d873e75eb478a9e5e9c21975f40f7616c6f07803deae1a05c72cb00be37fb081&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Dasset1.md&response-content-type=application%2Foctet-stream
+{'Accept': 'application/octet-stream', 'User-Agent': 'PyGithub/Python'}
+None
+200
+[('Connection', 'keep-alive'), ('Content-Length', '1105'), ('Content-Type', 'application/octet-stream'), ('Last-Modified', 'Thu, 30 Jan 2025 11:11:33 GMT'), ('ETag', '"0x8DD411EDB0E39C3"'), ('Server', 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'), ('x-ms-request-id', '64fa4512-201e-0070-1b08-7358a2000000'), ('x-ms-version', '2025-01-05'), ('x-ms-creation-time', 'Thu, 30 Jan 2025 11:11:33 GMT'), ('x-ms-blob-content-md5', 'UBFx+zhwCTZq1WUNjeY/Kw=='), ('x-ms-lease-status', 'unlocked'), ('x-ms-lease-state', 'available'), ('x-ms-blob-type', 'BlockBlob'), ('Content-Disposition', 'attachment; filename=asset1.md'), ('x-ms-server-encrypted', 'true'), ('Via', '1.1 varnish, 1.1 varnish'), ('Fastly-Restarts', '1'), ('Accept-Ranges', 'bytes'), ('Date', 'Thu, 30 Jan 2025 12:21:27 GMT'), ('Age', '2'), ('X-Served-By', 'cache-iad-kcgs7200088-IAD, cache-ams2100086-AMS'), ('X-Cache', 'MISS, HIT'), ('X-Cache-Hits', '0, 1'), ('X-Timer', 'S1738239687.932711,VS0,VE1')]
+IyBQeUdpdEh1YgoKWyFbUHlQSV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9weXBpL3YvUHlHaXRo
+dWIuc3ZnKV0oaHR0cHM6Ly9weXBpLm9yZy9wcm9qZWN0L1B5R2l0aHViLykKIVtDSV0oaHR0cHM6
+Ly9naXRodWIuY29tL1B5R2l0aHViL1B5R2l0aHViL3dvcmtmbG93cy9DSS9iYWRnZS5zdmcpClsh
+W0RvY3VtZW50YXRpb25dKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvZG9jcy1zdGFibGUt
+YnJpZ2h0Z3JlZW4uc3ZnKV0oaHR0cHM6Ly9weWdpdGh1Yi5yZWFkdGhlZG9jcy5pby9lbi9zdGFi
+bGUvKQpbIVtMaWNlbnNlXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2xpY2Vuc2UtTEdQ
+TC1ibHVlLnN2ZyldKGh0dHBzOi8vd3d3LmdudS5vcmcvbGljZW5zZXMvbGdwbC0zLjAuaHRtbCkK
+ClB5dGhvbiBjbGllbnQgZm9yIHRoZSBbR2l0SHViIFJFU1QgQVBJXShodHRwczovL2RvY3MuZ2l0
+aHViLmNvbS9lbi9yZXN0KS4gTWFuYWdlIHJlcG9zaXRvcmllcywgdXNlcnMsIG9yZ2FuaXphdGlv
+bnMsIGFuZCBvdGhlciByZXNvdXJjZXMgZnJvbSBQeXRob24uCgojIyBJbnN0YWxsYXRpb24KCmBg
+YGJhc2gKcGlwIGluc3RhbGwgUHlHaXRodWIKYGBgCgojIyBVc2FnZQoKYGBgcHl0aG9uCmZyb20g
+Z2l0aHViIGltcG9ydCBBdXRoLCBHaXRodWIKCmF1dGggPSBBdXRoLlRva2VuKCJhY2Nlc3NfdG9r
+ZW4iKQpnID0gR2l0aHViKGF1dGg9YXV0aCkKCmZvciByZXBvIGluIGcuZ2V0X3VzZXIoKS5nZXRf
+cmVwb3MoKToKICAgIHByaW50KHJlcG8ubmFtZSkKCmcuY2xvc2UoKQpgYGAKCkZvciBHaXRIdWIg
+RW50ZXJwcmlzZSBTZXJ2ZXIsIHNldCBgYmFzZV91cmxgIChmb3IgZXhhbXBsZSBgaHR0cHM6Ly97
+aG9zdG5hbWV9L2FwaS92M2ApLgoKIyMgRG9jdW1lbnRhdGlvbgoKW2h0dHBzOi8vcHlnaXRodWIu
+cmVhZHRoZWRvY3MuaW8vZW4vc3RhYmxlL10oaHR0cHM6Ly9weWdpdGh1Yi5yZWFkdGhlZG9jcy5p
+by9lbi9zdGFibGUvaW50cm9kdWN0aW9uLmh0bWwpCgojIyBDb250cmlidXRpbmcKClNlZSBbQ09O
+VFJJQlVUSU5HLm1kXShodHRwczovL2dpdGh1Yi5jb20vUHlHaXRodWIvUHlHaXRodWIvYmxvYi9t
+YWluL0NPTlRSSUJVVElORy5tZCkuCg==
+
+
+https
+GET
+api.github.com
+None
+/repos/EnricoMi/PyGithub/releases/assets/224868556
+{'Accept': 'application/octet-stream', 'Authorization': 'token private_token_removed', 'User-Agent': 'PyGithub/Python'}
+None
+302
+[('Date', 'Thu, 30 Jan 2025 12:21:27 GMT'), ('Content-Type', 'text/html;charset=utf-8'), ('Content-Length', '0'), ('Location', 'https://objects.githubusercontent.com/github-production-release-asset-2e65be/446365735/fe97f261-2422-4ee7-b080-b41991c18d74?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20250130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250130T122127Z&X-Amz-Expires=300&X-Amz-Signature=3b02fdcac6556ad0069cf0ca74bd7ad69a98e267f947d8872f064f267673b923&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Dasset2.gz&response-content-type=application%2Foctet-stream'), ('x-github-api-version-selected', '2022-11-28'), ('X-RateLimit-Limit', '5000'), ('X-RateLimit-Remaining', '4994'), ('X-RateLimit-Reset', '1738243279'), ('X-RateLimit-Used', '6'), ('X-RateLimit-Resource', 'core'), ('Access-Control-Expose-Headers', 'ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset'), ('Access-Control-Allow-Origin', '*'), ('Strict-Transport-Security', 'max-age=31536000; includeSubdomains; preload'), ('X-Frame-Options', 'deny'), ('X-Content-Type-Options', 'nosniff'), ('X-XSS-Protection', '0'), ('Referrer-Policy', 'origin-when-cross-origin, strict-origin-when-cross-origin'), ('Content-Security-Policy', "default-src 'none'"), ('Vary', 'Accept-Encoding, Accept, X-Requested-With'), ('Server', 'github.com'), ('X-GitHub-Request-Id', 'D898:26EC3A:17BB424:186DF2F:679B6EC7')]
+
+
+https
+GET
+objects.githubusercontent.com
+None
+/github-production-release-asset-2e65be/446365735/fe97f261-2422-4ee7-b080-b41991c18d74?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20250130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250130T122127Z&X-Amz-Expires=300&X-Amz-Signature=3b02fdcac6556ad0069cf0ca74bd7ad69a98e267f947d8872f064f267673b923&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Dasset2.gz&response-content-type=application%2Foctet-stream
+{'Accept': 'application/octet-stream', 'User-Agent': 'PyGithub/Python'}
+None
+200
+[('Connection', 'keep-alive'), ('Content-Length', '1199'), ('Content-Type', 'application/octet-stream'), ('Last-Modified', 'Thu, 30 Jan 2025 11:11:37 GMT'), ('ETag', '"0x8DD411EDD6F45C4"'), ('Server', 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'), ('x-ms-request-id', '3d1464c0-a01e-0023-7a09-737b96000000'), ('x-ms-version', '2025-01-05'), ('x-ms-creation-time', 'Thu, 30 Jan 2025 11:11:37 GMT'), ('x-ms-blob-content-md5', 'RttfZbsGgE9+IX1ifB7xdQ=='), ('x-ms-lease-status', 'unlocked'), ('x-ms-lease-state', 'available'), ('x-ms-blob-type', 'BlockBlob'), ('Content-Disposition', 'attachment; filename=asset2.gz'), ('x-ms-server-encrypted', 'true'), ('Via', '1.1 varnish, 1.1 varnish'), ('Fastly-Restarts', '1'), ('Accept-Ranges', 'bytes'), ('Date', 'Thu, 30 Jan 2025 12:21:27 GMT'), ('Age', '3472'), ('X-Served-By', 'cache-iad-kcgs7200038-IAD, cache-ams2100094-AMS'), ('X-Cache', 'MISS, HIT'), ('X-Cache-Hits', '0, 1'), ('X-Timer', 'S1738239688.549926,VS0,VE1')]
+H4sICPWaYWcAA1JFQURNRS5tZACVVmFv2zYQ/c5fwSYYZgO1FHTA0BoIiixNXGNJ6iXuCiwIHEo6S4wpUiUpOw==
+7rD/vjtKsl3DQzMjMSjy3d27u3eUj/lkPZL+Y50wdv/qfrKejB96hfeVG8axLPPIFRJU5iJp4mpdyXgZB4OiTg==
+IrfM+1swnUbV2hdGR8bmDbrD9tmr+/Mdz3njITXlBrJdrIxdzJVZufh8HCciyyGEIn4WROYLyEzq/pNmsIgJMg==
+cF4kCgaJlXnhcwugydN759cKTudK+O/4t6R2YpA70HHjJn4fPJ82T4HOlUxBO/gBFdWgBlejydUgUTXsVQ5ZrQ==
+5EJWkEkRSkdP8ejm8+wKnAM7G4EGK9RsUifoa9ZGDQzulEgXP4gfMD+9OUkLoTWoAS7x7xCTJyOxQgQPrfGbog==
+DCprniD1sSuEhWwm9VJ6iL/5QVY/vX337J8H9e+Xf/n8LH9z8s78+ucKvpZvn+GPQPJTBZrfmdqmwD+CqsDudA==
+b7VaYbAMvJUCO01xu6jbRUjExTVWw+1xfol9YEGg1Cy3lu0GFSovDugwsUKnRVwK58HGuRVVsSPHF/sJwc8Rww==
+g+6GPHlBz8gnNilYDILB4CR89mLvDFLl5nFA9hnrhppLxwWOOE0lVxIzsmvuDRdpitLiKHN+3yJvL+6m/AzHPw==
+YtMCzTo0aJK742tTk2UpNJa5s3rgFlxorOOuTgsuHO5UxklvrAT3mlPLOKpnLhU9Cp1xlLjQ8pvw0mjHpSbXtg==
+IymqCjXenEV4J+2zG/Iu9TCgO/njoCIZ35nsILcgxo6P+VjjCCvF2OPjYyJcwSpZIY2wybuu0WFA38myUsA/QA==
+aYJFc8WxuTUlbxxzRBjreWvIjvlZjZXVvs2DmpDBXGrI+FKK1ioi0CE3YR+d1E7qHAu2aZZZgGYCT/lpAEVT2g==
+6R0157NwftQn00tpnecp3mQesP+j1j+lqFMYEqS5S/gXSDreObptlj0KckpfwVtrfqFxDCorHfAV7vC0dh7JFw==
+xnktSti1x6rCrLbq9Khrwd8d7J9Y0FvklyPUwndRplgxXimxbrwHTbSRTUJ3jxuyubFBXiSaPMrBz0hevX5YBg==
+3fX6Q8bxgzy179FWRFGbCIanyiD91OA9mDbyE3PMilTK8iic9vqb1n8waV1iH0MXGbs2FjAykiibvqbYnAT43A==
+1KRq3YzTZvSyXWuOEwHR/3nbIH9rsjrQjApfqn7DCZagTEWO6fmYnxsEyqT2qBbGrozOB5hRyTPpsEOOYtPQJQ==
+dR5KZz3mjHmUAgOIjSZbzmPnasC5C9eVhaWEVVCv0bALm9Q4KbfwFbGepvQS+1LuV4cy4/fnn26mt+PfPk/HNw==
+o6jMHmim9/cOTeqh+1iZJCbe8Z6DphDXXUYWb9OKsS/wMzISWECs2Jo7gAUNVLmFYcOER7lhMs3bA3Ol/EPBKg==
+ytG2OYadtPa4oQDFjUmP5+FKpB8r1HvB21dk41Rhmyx6dJvfV8FFIZY0kEv0iYWXNFG4JDkvACqiRxqiy58LJQ==
+CYtGK1DqNfLHJQoOMAFFN7EzJVBfZCO867PxzRT/L27vOF22EfsXoc0EItwJAAA=
